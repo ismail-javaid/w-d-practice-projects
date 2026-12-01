@@ -16,7 +16,7 @@ function formatTime(seconds) {
 
 async function getfunction(folder) {
     currfolder = folder;
-    let a = await fetch(`http://127.0.0.1:5500/${folder}`)
+    let a = await fetch(`${folder}/`)
     let response = await a.text();
     let div = document.createElement("div");
     div.innerHTML = response;
@@ -62,7 +62,7 @@ async function getfunction(folder) {
 
 const playmusic = (track) => {
     // let audio = new Audio("/songs/" + track);
-    currentsong.src = `/${currfolder}/` + track;
+    currentsong.src = `${currfolder}/` + track;
 
     currentsong.play();
     play.src = "pause.svg";
@@ -74,7 +74,7 @@ const playmusic = (track) => {
 
 
 async function displayalbum() {
-    let a = await fetch(`http://127.0.0.1:5500/songs/`)
+    let a = await fetch(`songs/`)
     let response = await a.text();
     let div = document.createElement("div");
     div.innerHTML = response
@@ -86,11 +86,11 @@ async function displayalbum() {
         if (e.href.includes("/songs/")) {
     
             let folder = e.href.split("/").slice(-1)[0]
-            let a = await fetch(`http://127.0.0.1:5500/songs/${folder}/info.json`)
+            let a = await fetch(`songs/${folder}/info.json`)
             let response = await a.json();
             cards.innerHTML = cards.innerHTML + `  <div data-folder="${folder}" class="card1">
                         <i class="hgi hgi-stroke hgi-rounded hgi-play-circle-02"></i>
-                        <img src="/songs/${folder}/cover.jpg" alt="">
+                        <img src="songs/${folder}/cover.jpg" alt="">
                         <div>
                             <p>${response.title}</p>
                             
@@ -114,7 +114,7 @@ async function displayalbum() {
 
 async function main() {
     await getfunction("songs/cs");
-    currentsong.src = "/songs/" + songs[0];
+    currentsong.src = `${currfolder}/` + songs[0];
     document.querySelector(".songinfo").innerHTML = decodeURI(songs[0]);
 
     displayalbum()
