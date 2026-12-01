@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css">
+</head>
+
+<body>
+    <nav>
+
+        <div class="leftnav">
+
+            <img src="logo.svg" alt="">
+            <i class="hgi hgi-stroke hgi-rounded hgi-menu-01 hamburger"></i>
+
+            <div class="home"> <img src="home.svg" alt=""></div>
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="what do you want to play?">
+            </div>
+        </div>
+
+
+        <div class="rightnav">
+            <div class="links">
+                <a href="">
+                    <p>Premium</p>
+                </a>
+                <a href="">
+                    <p>Support</p>
+                </a>
+                <a href="">
+                    <p>Download</p>
+                </a>
+            </div>
+
+            <p class="line">|</p>
+
+            <button class="sp">Sign up</button>
+            <button class="lg">Log in</button>
+
+        </div>
+
+    </nav>
+
+
+    <main>
+        <div class="left">
+            <div class="startleft">
+                <p>Your Library</p>
+                <button><i class="fa-solid fa-plus"></i> Create</button>
+            </div>
+
+
+            <div class="song">
+                <ul>
+
+                </ul>
+            </div>
+
+
+            <div class="leftitems">
+                <p>Legal</p>
+                <p>Safety & privacy center</p>
+                <p>Privacy policy</p>
+                <p>Cookies</p>
+                <p>About ads</p>
+                <p>Accessibility</p>
+            </div>
+
+            <div class="lanbtn">
+                <button><i class="hgi hgi-stroke hgi-rounded hgi-globe-02"></i>English</button>
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="rightstart">
+                <h2>Trending songs</h2>
+                <p>Show all</p>
+            </div>
+
+            <div class="cards">
+                
+            </div>
+
+
+
+            <div class="playbar">
+                <div class="insidebar">
+                    <div class="songinfo"></div>
+                    <div class="playicon">
+                        <i id="previous" class="hgi hgi-stroke hgi-rounded hgi-previous"></i>
+                        <img id="play" src="play.svg" alt="">
+                        <i id="next" class="hgi hgi-stroke hgi-rounded hgi-next"></i>
+                    </div>
+                    <div class="seekbar">
+                        <div class="circle"></div>
+
+                    </div>
+                    <div class="mainvolume">
+                        <div class="songtime"></div>
+                        <div class="volume">
+                            <img src="volume.svg" alt="">
+                            <input type="range" name="volume">
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
