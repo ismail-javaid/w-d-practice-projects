@@ -16,21 +16,10 @@ function formatTime(seconds) {
 
 async function getfunction(folder) {
     currfolder = folder;
-    let a = await fetch(`${folder}/`)
-    let response = await a.text();
-    let div = document.createElement("div");
-    div.innerHTML = response;
-    let as = div.getElementsByTagName("a");
+    let a = await fetch(encodeURI(`${folder}/info.json`))
+    let response = await a.json();
 
-    songs = [];
-
-    for (let i = 0; i < as.length; i++) {
-        let element = as[i];
-        if (element.href.endsWith(".mp3")) {
-            songs.push(decodeURIComponent(element.href.split(`/${folder}/`)[1]));
-        }
-
-    }
+    songs = response.songs || [];
     let songul = document.querySelector(".song").getElementsByTagName("ul")[0];
     songul.innerHTML = ""
     for (const song of songs) {
@@ -62,7 +51,7 @@ async function getfunction(folder) {
 
 const playmusic = (track) => {
     // let audio = new Audio("/songs/" + track);
-    currentsong.src = `${currfolder}/` + track;
+    currentsong.src = encodeURI(`${currfolder}/` + track);
 
     currentsong.play();
     play.src = "pause.svg";
@@ -74,31 +63,21 @@ const playmusic = (track) => {
 
 
 async function displayalbum() {
-    let a = await fetch(`songs/`)
-    let response = await a.text();
-    let div = document.createElement("div");
-    div.innerHTML = response
-    let anchor = div.getElementsByTagName("a")
-    let array = Array.from(anchor)
-    for (let index = 0; index < array.length; index++) {
-        const e = array[index];
-
-        if (e.href.includes("/songs/")) {
-    
-            let folder = e.href.split("/").slice(-1)[0]
-            let a = await fetch(`songs/${folder}/info.json`)
-            let response = await a.json();
-            cards.innerHTML = cards.innerHTML + `  <div data-folder="${folder}" class="card1">
-                        <i class="hgi hgi-stroke hgi-rounded hgi-play-circle-02"></i>
-                        <img src="songs/${folder}/cover.jpg" alt="">
-                        <div>
-                            <p>${response.title}</p>
-                            
-                        </div>
-                        <p>${response.description}</p>
-                    </div>`
-    
-        }
+    let a = await fetch(`songs/albums.json`)
+    let folders = await a.json();
+    for (let index = 0; index < folders.length; index++) {
+        const folder = folders[index];
+        let a = await fetch(`songs/${encodeURIComponent(folder)}/info.json`)
+        let response = await a.json();
+        cards.innerHTML = cards.innerHTML + `  <div data-folder="${folder}" class="card1">
+                    <i class="hgi hgi-stroke hgi-rounded hgi-play-circle-02"></i>
+                    <img src="${encodeURI(`songs/${folder}/cover.jpg`)}" alt="">
+                    <div>
+                        <p>${response.title}</p>
+                        
+                    </div>
+                    <p>${response.description}</p>
+                </div>`
     }
     Array.from(document.getElementsByClassName("card1")).forEach(e => {
 
@@ -114,8 +93,8 @@ async function displayalbum() {
 
 async function main() {
     await getfunction("songs/cs");
-    currentsong.src = `${currfolder}/` + songs[0];
-    document.querySelector(".songinfo").innerHTML = decodeURI(songs[0]);
+    currentsong.src = encodeURI(`${currfolder}/` + songs[0]);
+    document.querySelector(".songinfo").innerHTML = songs[0];
 
     displayalbum()
 

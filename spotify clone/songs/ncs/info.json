@@ -1,7 +1,18 @@
 {
-
     "title": "No copy right song",
-    "description": "songs for you"
-    
-
-}           
+    "description": "songs for you",
+    "songs": [
+        "A New Adventure - Asher Fulero - Copy.mp3",
+        "A New Adventure - Asher Fulero.mp3",
+        "Behold The Mystery - Asher Fulero - Copy.mp3",
+        "Behold The Mystery - Asher Fulero.mp3",
+        "Listen To Me - Asher Fulero - Copy.mp3",
+        "Listen To Me - Asher Fulero.mp3",
+        "Nothing Lasts Forever (feat. Girl Named GOLDEN) - half.cool - Copy.mp3",
+        "Nothing Lasts Forever (feat. Girl Named GOLDEN) - half.cool.mp3",
+        "Ripples In Time - Asher Fulero - Copy.mp3",
+        "Ripples In Time - Asher Fulero.mp3",
+        "Snowfall - Asher Fulero - Copy.mp3",
+        "Snowfall - Asher Fulero.mp3"
+    ]
+}
