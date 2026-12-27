@@ -1,19 +1,6 @@
-import {
-  Atom,
-  Braces,
-  CodeXml,
-  Database,
-  GitBranch,
-  Layers,
-  Palette,
-  PenTool,
-  Server,
-  Terminal,
-  Triangle,
-  Wind,
-} from 'lucide-react'
+import { Braces, CodeXml, Database, GitBranch, Palette, PenTool, Triangle, Wind } from 'lucide-react'
 import { skillCategories } from '../data/content'
-import { FigmaIcon, GitHubIcon } from './Icons'
+import { ExpressIcon, FigmaIcon, GitHubIcon, MongoIcon, NodeIcon, ReactIcon } from './Icons'
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
 
@@ -22,13 +9,13 @@ const icons = {
   css: Palette,
   js: Braces,
   tailwind: Wind,
-  react: Atom,
+  react: ReactIcon,
   nextjs: Triangle,
   git: GitBranch,
   github: GitHubIcon,
-  node: Terminal,
-  server: Server,
-  layers: Layers,
+  node: NodeIcon,
+  express: ExpressIcon,
+  mongo: MongoIcon,
   database: Database,
   ux: PenTool,
   figma: FigmaIcon,
@@ -64,7 +51,7 @@ export default function Skills() {
           index="02"
           eyebrow="Skills"
           title="Technical Skills"
-          intro="My primary strength is Front-End Development. React.js, Next.js, back-end tools, and databases are technologies I am actively learning and improving—no inflated scores or percentages."
+          intro="HTML, CSS, JavaScript, and Tailwind CSS are core skills. React.js, Next.js, backend tools, MongoDB, and the MERN stack are in progress. Labels describe where I actually am — there are no scores or percentages."
         />
 
         <div className="mt-12 space-y-12">

@@ -10,10 +10,10 @@ export default function Internship() {
             <div className="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full bg-brass/15 blur-3xl" />
             <p className="font-mono text-[11px] tracking-[0.28em] text-brass uppercase">07 / Internship</p>
             <h2 className="mt-4 max-w-3xl font-display text-4xl leading-tight text-ivory md:text-6xl">
-              Open to Front-End Development Internship Opportunities
+              Open to Web Development Internship Opportunities
             </h2>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-mist sm:text-lg">
-              I am looking for an opportunity to apply my frontend development skills, gain professional experience, collaborate with developers, and contribute to real-world projects while continuously improving my technical abilities.
+              I am looking for an opportunity to apply my web development skills, gain professional experience, collaborate with developers, and contribute to real projects while I keep learning.
             </p>
             <div className="mt-8">
               <Button href="#contact">Contact Me</Button>

@@ -8,8 +8,10 @@ const items = [
   'Figma',
   'React.js — learning',
   'Next.js — learning',
-  'Node.js & Express — basic',
-  'Redis & MySQL — basic',
+  'Node.js & Express — learning',
+  'MongoDB — learning',
+  'MERN Stack — in progress',
+  'SQL & MySQL — basic',
 ]
 
 export default function Marquee() {

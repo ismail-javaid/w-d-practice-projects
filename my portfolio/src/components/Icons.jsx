@@ -22,6 +22,52 @@ export function WhatsAppIcon({ className = 'h-5 w-5' }) {
   )
 }
 
+export function MongoIcon({ className = 'h-5 w-5' }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" fill="currentColor">
+      <path d="M12.1 1.6c-.15.2-2.7 3.55-3.35 6.55-.55 2.55-.35 4.7.55 6.85.7 1.65 1.15 2.7 1.15 4.55 0 .55.15 1.05.35 1.85.1.35.55.2.6-.15.15-1.35.85-2.55 1.45-3.7.85-1.6 1.15-2.85 1.15-4.55 0-2.15-.7-4.05-1.55-5.9C11.4 5.35 12.25 2.15 12.4 1.7c.1-.25-.2-.35-.3-.1Z" />
+      <path d="M12.55 2.05c.55 1.7 1.85 3.55 2.55 5.55.85 2.4 1.05 4.55.45 6.85-.5 1.9-1.55 3.35-2.35 5.05-.25.55.45.9.75.45 1.35-2.05 2.85-4.15 3.35-6.7.55-2.7.15-5.35-1.05-7.75C15.15 4.05 13.4 2.35 12.7 1.7c-.2-.2-.35.05-.15.35Z" />
+    </svg>
+  )
+}
+
+export function ExpressIcon({ className = 'h-5 w-5' }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" fill="currentColor">
+      <text
+        x="1.2"
+        y="16.5"
+        fontFamily="Georgia, 'Times New Roman', serif"
+        fontSize="13"
+        fontStyle="italic"
+        fontWeight="600"
+      >
+        ex
+      </text>
+    </svg>
+  )
+}
+
+export function ReactIcon({ className = 'h-5 w-5' }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" fill="none" stroke="currentColor">
+      <circle cx="12" cy="12" r="1.7" fill="currentColor" stroke="none" />
+      <ellipse cx="12" cy="12" rx="9" ry="3.5" strokeWidth="1.4" />
+      <ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(60 12 12)" strokeWidth="1.4" />
+      <ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(120 12 12)" strokeWidth="1.4" />
+    </svg>
+  )
+}
+
+export function NodeIcon({ className = 'h-5 w-5' }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" fill="none" stroke="currentColor">
+      <path d="M12 2.4 20.4 7.2v9.6L12 21.6 3.6 16.8V7.2L12 2.4Z" strokeWidth="1.4" strokeLinejoin="round" />
+      <path d="M8.2 14.2V9.8l3.8 6.6 3.8-6.6v4.4" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  )
+}
+
 export function FigmaIcon({ className = 'h-5 w-5' }) {
   return (
     <svg viewBox="0 0 24 24" className={className} aria-hidden="true" fill="currentColor">

@@ -1,8 +1,8 @@
 export const profile = {
   name: 'Ismail Javaid',
   age: 18,
-  role: 'Front-End Developer',
-  profession: 'Student & Front-End Developer',
+  role: 'Web Developer',
+  profession: 'Student & Web Developer',
   email: 'IsmailArain4578@gmail.com',
   emailHref: 'mailto:IsmailArain4578@gmail.com',
   phone: '03091239362',
@@ -14,74 +14,87 @@ export const profile = {
 }
 
 export const about = [
-  'I am a student and Front-End Developer passionate about creating modern and user-friendly websites.',
-  'I have learned frontend development using HTML, CSS, JavaScript, and Tailwind CSS. I am also learning React and Next.js to improve my frontend development skills.',
-  'Alongside frontend development, I have started learning backend development. I have basic knowledge of Node.js, Express.js, Redis, and databases, and I am continuously improving my understanding of backend technologies.',
-  'I am currently looking for a Front-End Development Internship where I can apply my skills, gain practical industry experience, work on real-world projects, and continue growing as a developer.',
+  'I am a student and Web Developer, focused on building clear and usable websites.',
+  'I have learned HTML, CSS, JavaScript, and Tailwind CSS. I am learning React.js and Next.js, and I am also learning backend development with Node.js and Express.js.',
+  'I have started working with MongoDB using the native MongoDB Node.js driver, and I am exploring the MERN stack. I also have basic UI/UX design knowledge and use Figma for simple interface work.',
+  'I am interested in web development opportunities and internships where I can apply what I know, learn from real projects, and keep growing as a developer.',
 ]
 
 export const facts = [
   { label: 'Age', value: '18' },
-  { label: 'Primary Focus', value: 'HTML5, CSS3, JavaScript, Tailwind CSS' },
-  { label: 'Learning', value: 'React.js, Next.js & Back-End (Node.js, Express.js, Redis, SQL/MySQL)' },
-  { label: 'Design', value: 'Figma & Basic UI/UX Design' },
-  { label: 'Career Goal', value: 'Front-End Development Internship' },
+  { label: 'Core Skills', value: 'HTML5, CSS3, JavaScript, Tailwind CSS' },
+  { label: 'Learning', value: 'React.js, Next.js, Node.js, Express.js, MongoDB, and the MERN stack' },
+  { label: 'Databases', value: 'MongoDB (learning), SQL and MySQL (basic knowledge)' },
+  { label: 'Design', value: 'Figma and basic UI/UX design' },
+  { label: 'Career Goal', value: 'Web Development Internship' },
 ]
 
 export const skillCategories = [
   {
-    id: 'frontend',
-    title: 'Frontend Development',
-    badge: 'Primary Strength',
-    description: 'Core focus area for building responsive, interactive user interfaces.',
+    id: 'web',
+    title: 'Web Development',
+    badge: 'Core Skills',
+    description: 'The foundation I use to build responsive websites, with React.js and Next.js still in progress.',
     items: [
-      { name: 'HTML5', icon: 'html', note: 'Semantic structure and accessibility' },
-      { name: 'CSS3', icon: 'css', note: 'Responsive layouts, Flexbox, Grid & media queries' },
-      { name: 'JavaScript', icon: 'js', note: 'Interactive DOM logic, events & API integration' },
-      { name: 'Tailwind CSS', icon: 'tailwind', note: 'Modern utility-first styling and spacing' },
-      { name: 'React.js', icon: 'react', note: 'Component-driven UIs and state', status: 'Learning' },
+      { name: 'HTML5', icon: 'html', note: 'Semantic structure and accessibility', status: 'Core Skills' },
+      { name: 'CSS3', icon: 'css', note: 'Responsive layouts, Flexbox, Grid, and media queries', status: 'Core Skills' },
+      { name: 'JavaScript', icon: 'js', note: 'Interactive DOM logic, events, and API integration', status: 'Core Skills' },
+      { name: 'Tailwind CSS', icon: 'tailwind', note: 'Utility-first styling and spacing', status: 'Core Skills' },
+      { name: 'React.js', icon: 'react', note: 'Component-driven interfaces and state', status: 'Learning' },
       { name: 'Next.js', icon: 'nextjs', note: 'React framework fundamentals', status: 'Learning' },
     ],
   },
   {
-    id: 'vcs',
-    title: 'Version Control',
-    badge: 'Workflow',
-    description: 'Tracking changes cleanly and managing repositories.',
+    id: 'mern',
+    title: 'MERN Stack',
+    badge: 'In Progress',
+    description: 'I am learning these four technologies together. This is not professional MERN experience.',
     items: [
-      { name: 'Git', icon: 'git', note: 'Commit history, branching & local workflow' },
-      { name: 'GitHub', icon: 'github', note: 'Remote repositories and project hosting' },
+      { name: 'MongoDB', icon: 'mongo', note: 'Started with the native MongoDB Node.js driver', status: 'Learning' },
+      { name: 'Express.js', icon: 'express', note: 'Routing and API fundamentals', status: 'Learning' },
+      { name: 'React.js', icon: 'react', note: 'The interface layer of the stack', status: 'Learning' },
+      { name: 'Node.js', icon: 'node', note: 'JavaScript runtime for the server side', status: 'Learning' },
     ],
   },
   {
     id: 'backend',
     title: 'Backend Development',
-    badge: 'Basic · In Progress',
-    description: 'Foundational knowledge currently being learned alongside frontend.',
+    badge: 'Learning',
+    description: 'Server-side JavaScript I am studying alongside web development.',
     items: [
-      { name: 'Node.js', icon: 'node', note: 'Server-side JavaScript basics', status: 'Basic · Learning' },
-      { name: 'Express.js', icon: 'server', note: 'Basic routing and API fundamentals', status: 'Basic · Learning' },
-      { name: 'Redis', icon: 'layers', note: 'Introductory caching concepts (currently learning)', status: 'Basic · Learning' },
+      { name: 'Node.js', icon: 'node', note: 'Server-side JavaScript basics', status: 'Learning' },
+      { name: 'Express.js', icon: 'express', note: 'Basic routing and API fundamentals', status: 'Learning' },
     ],
   },
   {
     id: 'database',
     title: 'Database',
-    badge: 'Basic · In Progress',
-    description: 'Developing foundational understanding of relational data.',
+    badge: 'In Progress',
+    description: 'MongoDB is what I am practicing now. SQL and MySQL are basic knowledge.',
     items: [
-      { name: 'SQL', icon: 'database', note: 'Core queries, filtering & table basics', status: 'Basic · Learning' },
-      { name: 'MySQL', icon: 'database', note: 'Relational database basics', status: 'Basic · Learning' },
+      { name: 'MongoDB', icon: 'mongo', note: 'Native MongoDB Node.js driver', status: 'Learning' },
+      { name: 'SQL', icon: 'database', note: 'Core queries, filtering, and table basics', status: 'Basic Knowledge' },
+      { name: 'MySQL', icon: 'database', note: 'Relational database basics', status: 'Basic Knowledge' },
+    ],
+  },
+  {
+    id: 'vcs',
+    title: 'Version Control',
+    badge: 'Core Skills',
+    description: 'Tracking changes and keeping project work on GitHub.',
+    items: [
+      { name: 'Git', icon: 'git', note: 'Commit history, branching, and local workflow', status: 'Core Skills' },
+      { name: 'GitHub', icon: 'github', note: 'Remote repositories and project hosting', status: 'Core Skills' },
     ],
   },
   {
     id: 'uiux',
     title: 'UI/UX Design',
-    badge: 'Design',
-    description: 'Designing user flows, prototypes, and case studies before coding.',
+    badge: 'Basic Knowledge',
+    description: 'Simple interface work in Figma, kept separate from coded web projects.',
     items: [
-      { name: 'Figma', icon: 'figma', note: 'Interactive prototypes and case studies' },
-      { name: 'Basic UI/UX Design', icon: 'ux', note: 'Wireframes, layout hierarchy & user journeys' },
+      { name: 'Figma', icon: 'figma', note: 'Prototypes and a case-study presentation', status: 'Basic Knowledge' },
+      { name: 'Basic UI/UX Design', icon: 'ux', note: 'Wireframes, layout hierarchy, and user journeys', status: 'Basic Knowledge' },
     ],
   },
 ]
@@ -90,20 +103,27 @@ export const learning = [
   {
     name: 'React.js & Next.js',
     icon: 'react',
-    status: 'Actively Learning',
-    tags: ['React.js', 'Next.js', 'Component Architecture'],
-    note: 'Building on my HTML, CSS, JavaScript, and Tailwind CSS foundation by learning React.js and Next.js for modern web applications.',
+    status: 'Learning',
+    tags: ['React.js', 'Next.js'],
+    note: 'Building on HTML, CSS, JavaScript, and Tailwind CSS by learning React.js and Next.js.',
   },
   {
-    name: 'Back-End & Databases',
+    name: 'Node.js & Express.js',
     icon: 'server',
-    status: 'Basic · In Progress',
-    tags: ['Node.js', 'Express.js', 'Redis', 'SQL', 'MySQL'],
-    note: 'Continuously improving my foundational understanding of Node.js, Express.js, Redis, SQL, and MySQL while staying focused on Front-End Development.',
+    status: 'Learning',
+    tags: ['Node.js', 'Express.js'],
+    note: 'Learning backend development with Node.js and Express.js, including basic routing and APIs.',
+  },
+  {
+    name: 'MongoDB & MERN',
+    icon: 'database',
+    status: 'In Progress',
+    tags: ['MongoDB', 'MERN Stack'],
+    note: 'I have started MongoDB with the native Node.js driver and I am exploring how it fits with Express.js, React.js, and Node.js.',
   },
 ]
 
-export const roles = ['Front-End Developer', 'Student & Front-End Developer', 'Learning React & Next.js']
+export const roles = ['Web Developer', 'Student & Web Developer', 'MERN Stack Developer — Learning']
 
 export const projects = [
   {
@@ -123,7 +143,7 @@ export const projects = [
     id: 'netflix',
     title: 'Netflix Clone',
     description:
-      'A Netflix-inspired frontend website created using HTML and CSS. Implemented CSS media queries to make the website responsive and compatible with mobile screen sizes.',
+      'A Netflix-inspired website created using HTML and CSS. Implemented CSS media queries to make the website responsive and compatible with mobile screen sizes.',
     tech: ['HTML', 'CSS'],
     highlight: 'Responsive Design',
     live: 'https://ismail-netflix-clone.vercel.app',
@@ -177,13 +197,13 @@ export const designStudies = [
 
 export const filters = [
   { id: 'all', label: 'All' },
-  { id: 'frontend', label: 'Frontend' },
+  { id: 'web', label: 'Web' },
   { id: 'javascript', label: 'JavaScript' },
   { id: 'design', label: 'UI/UX' },
 ]
 
 export function filterWork(id) {
-  if (id === 'frontend') return projects
+  if (id === 'web') return projects
   if (id === 'javascript') return projects.filter((item) => item.tech.includes('JavaScript'))
   if (id === 'design') return designStudies
   return [...projects, ...designStudies]

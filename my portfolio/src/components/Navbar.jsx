@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Download, Menu, X } from 'lucide-react'
 import { navLinks, profile } from '../data/content'
 
@@ -6,6 +6,9 @@ export default function Navbar() {
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const [active, setActive] = useState('')
+  const menuButtonRef = useRef(null)
+  const firstLinkRef = useRef(null)
+  const wasOpen = useRef(false)
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12)
@@ -35,6 +38,15 @@ export default function Navbar() {
     return () => {
       document.body.style.overflow = ''
     }
+  }, [open])
+
+  useEffect(() => {
+    if (open) {
+      firstLinkRef.current?.focus()
+    } else if (wasOpen.current && window.innerWidth < 1024) {
+      menuButtonRef.current?.focus()
+    }
+    wasOpen.current = open
   }, [open])
 
   useEffect(() => {
@@ -71,6 +83,7 @@ export default function Navbar() {
             <li key={link.href}>
               <a
                 href={link.href}
+                aria-current={active === link.href ? 'true' : undefined}
                 className={`text-sm transition hover:text-brass-2 ${
                   active === link.href ? 'text-brass-2' : 'text-mist'
                 }`}
@@ -94,6 +107,7 @@ export default function Navbar() {
 
         <button
           type="button"
+          ref={menuButtonRef}
           className="grid h-11 w-11 place-items-center rounded-full border border-ivory/15 lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
@@ -105,12 +119,17 @@ export default function Navbar() {
       </nav>
 
       {open ? (
-        <div id="mobile-menu" className="border-t border-line bg-ink px-5 py-6 lg:hidden">
+        <div
+          id="mobile-menu"
+          className="fixed inset-x-0 top-[4.5rem] bottom-0 z-30 overflow-y-auto border-t border-line bg-ink px-5 py-6 lg:hidden"
+        >
           <ul className="space-y-1">
-            {navLinks.map((link) => (
+            {navLinks.map((link, index) => (
               <li key={link.href}>
                 <a
+                  ref={index === 0 ? firstLinkRef : undefined}
                   href={link.href}
+                  aria-current={active === link.href ? 'true' : undefined}
                   onClick={() => setOpen(false)}
                   className="block rounded-2xl px-3 py-3 text-lg text-ivory hover:bg-white/[0.04]"
                 >

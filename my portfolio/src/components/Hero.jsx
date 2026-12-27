@@ -35,11 +35,10 @@ function TypedRole() {
   }, [text, deleting, index, reduce])
 
   return (
-    <p className="mt-5 font-mono text-sm tracking-[0.18em] text-brass-2 sm:text-base">
+    <p className="mt-5 max-w-full font-mono text-sm leading-relaxed tracking-[0.12em] text-brass-2 sm:text-base sm:tracking-[0.16em]">
       <span className="sr-only">{profile.role}</span>
-      <span aria-hidden="true" className="inline-grid">
-        <span className="invisible col-start-1 row-start-1 whitespace-nowrap">Student &amp; Front-End Developer</span>
-        <span className="col-start-1 row-start-1 whitespace-nowrap">
+      <span aria-hidden="true">
+        <span className="inline-block min-h-[2.8em] max-w-full sm:min-h-[1.5em]">
           {reduce ? profile.role : text}
           <span className="caret" />
         </span>
@@ -68,7 +67,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-brass/30 bg-brass/10 px-3 py-1.5 text-xs tracking-[0.16em] text-brass-2 uppercase"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-brass" />
-            Open to a front-end internship
+            Open to a web development internship
           </a>
 
           <h1 className="mt-6 font-display text-[3.15rem] leading-[0.92] text-ivory sm:text-7xl lg:text-[5.4rem]">
@@ -81,7 +80,7 @@ export default function Hero() {
           <TypedRole />
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-mist sm:text-lg">
-            Building modern web experiences with HTML, CSS, JavaScript, and Tailwind CSS. Currently learning React, Next.js, and Back-End Development.
+            Building websites with HTML, CSS, JavaScript, and Tailwind CSS. I am learning React.js, Next.js, Node.js, Express.js, and MongoDB, and exploring the MERN stack.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
@@ -116,7 +115,7 @@ export default function Hero() {
               </div>
             </div>
             <p className="relative mt-4 text-center font-mono text-[11px] tracking-[0.22em] text-mist uppercase">
-              Student · Front-End Developer
+              Student · Web Developer
             </p>
           </div>
         </div>

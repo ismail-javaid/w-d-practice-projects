@@ -1,6 +1,6 @@
 # Ismail Javaid — Portfolio
 
-Personal portfolio for Ismail Javaid, a student and front-end developer.
+Personal portfolio for Ismail Javaid, a student and web developer.
 
 ## Start locally
 

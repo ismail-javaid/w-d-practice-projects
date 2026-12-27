@@ -1,9 +1,11 @@
-import { Atom, Server } from 'lucide-react'
+import { Database, Server } from 'lucide-react'
 import { learning } from '../data/content'
+import MernStack from './MernStack'
+import { ReactIcon } from './Icons'
 import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
 
-const icons = { react: Atom, server: Server }
+const icons = { react: ReactIcon, server: Server, database: Database }
 
 export default function Learning() {
   return (
@@ -13,9 +15,10 @@ export default function Learning() {
           index="03"
           eyebrow="In progress"
           title="Currently Learning"
-          intro="Technologies I am actively studying and practicing to complement my core frontend skills."
+          intro="React.js, Next.js, Node.js, Express.js, and MongoDB are what I am studying now, alongside the MERN stack."
         />
-        <div className="mt-12 grid gap-4 md:grid-cols-2">
+        <MernStack />
+        <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {learning.map((item, index) => {
             const Icon = icons[item.icon]
             return (

@@ -8,7 +8,7 @@ import Reveal from './Reveal'
 import SectionHeading from './SectionHeading'
 
 function countFor(id) {
-  if (id === 'frontend') return projects.length
+  if (id === 'web') return projects.length
   if (id === 'javascript') return projects.filter((item) => item.tech.includes('JavaScript')).length
   if (id === 'design') return designStudies.length
   return projects.length + designStudies.length
@@ -25,7 +25,7 @@ function ProjectCard({ item, featured = false }) {
       <div className="flex flex-1 flex-col p-6">
         <div className="flex flex-wrap items-center gap-2">
           <span className="rounded-full border border-ivory/10 px-2.5 py-1 font-mono text-[10px] tracking-[0.16em] text-mist uppercase">
-            {item.kind === 'design' ? 'UI/UX · Figma' : 'Frontend'}
+            {item.kind === 'design' ? 'UI/UX · Figma' : 'Web Development'}
           </span>
           {item.featured ? (
             <span className="rounded-full bg-[#1ed760]/15 px-2.5 py-1 font-mono text-[10px] tracking-[0.16em] text-[#b6f5cf] uppercase">
@@ -51,7 +51,7 @@ function ProjectCard({ item, featured = false }) {
             </li>
           ))}
         </ul>
-        <div className="mt-6 flex flex-wrap gap-3">
+        <div className="mt-auto flex flex-wrap gap-3 pt-6">
           <Button href={item.live} external variant={item.kind === 'design' ? 'brass' : 'primary'}>
             {item.cta}
           </Button>
@@ -86,7 +86,7 @@ export default function Projects() {
           index="04"
           eyebrow="Selected work"
           title="Development Projects"
-          intro="My three featured frontend coding projects, plus filterable access to my Figma UI/UX work. Open any Live Demo or Figma link to explore the full project."
+          intro="Three coded web projects, with filters for JavaScript work and Figma UI/UX studies. Live demos and Figma links open the real project."
         />
 
         <div className="mt-8 flex flex-wrap gap-2" role="toolbar" aria-label="Filter projects">
